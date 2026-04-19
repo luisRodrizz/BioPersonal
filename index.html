@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio Personal</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Tu archivo de estilos -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header data-aos="fade-down" data-aos-duration="1000">
+    <h1 class="fw-bold">¡Hola! Soy <span class="text-dark">Luis Rodríguez</span></h1>
+    <p>Desarrollador web principiante | Aprendiendo React, TypeScript y más</p>
+    <img src="img/foto.png" alt="Avatar" class="perfil">
+
+    <!-- Botón modo oscuro -->
+    <button id="modoOscuroBtn" class="btn btn-light position-absolute top-0 end-0 m-3">
+    <i class="bi bi-moon"></i>
+    </button>
+  </header>
+
+  <!-- Sección Sobre mí + Educación --> <br/><br/><br/>
+  <section class="container text-center my-5" data-aos="fade-down" data-aos-duration="1000" data-aos-delay="200">
+    <h2 class="mb-3">Sobre mí</h2>
+    <p class="lead mb-4">
+        Me apasiona la tecnología, el diseño y el aprendizaje continuo.  
+        Actualmente estoy construyendo mis primeras páginas web con HTML, CSS y JavaScript.  
+        ¡Bienvenido a mi espacio personal en la web!
+    </p>
+
+    <div class="card bg-transparent border-0 mx-auto" style="max-width: 500px;">
+        <div class="card-body">
+        <h5 class="fw-bold text-success">Educación</h5>
+        <p class="mb-1">Estudiante de <strong>Ingeniería de Software con Inteligencia Artificial</strong></p>
+        <p class="mb-1">Institución: <strong>SENATI</strong></p>
+        <p class="mb-1">Ciclo actual: <strong>4° ciclo</strong></p>
+        <p class="text-muted mb-0">2024 - Presente</p>
+        </div>
+    </div>
+  </section>
+
+  <section class="container my-5 text-center" data-aos="fade-down">
+    <h2 class="mb-4">Habilidades</h2>
+    <div class="row justify-content-center g-4">
+        <div class="col-4 col-md-2">
+        <i class="bi bi-filetype-html fs-1 text-success"></i>
+        <p>HTML</p>
+        </div>
+        <div class="col-4 col-md-2">
+        <i class="bi bi-filetype-css fs-1 text-success"></i>
+        <p>CSS</p>
+        </div>
+        <div class="col-4 col-md-2">
+        <i class="bi bi-filetype-js fs-1 text-success"></i>
+        <p>JavaScript</p>
+        </div>
+        <div class="col-4 col-md-2">
+        <i class="bi bi-bootstrap fs-1 text-success"></i>
+        <p>Bootstrap</p>
+        </div>
+        <div class="col-4 col-md-2">
+        <i class="bi bi-filetype-tsx fs-1 text-success"></i>
+        <p>TypeScript</p>
+        </div>
+    </div>
+   </section>
+
+  <!-- Sección Proyectos -->
+  <section class="container my-5" data-aos="fade-down" data-aos-duration="1000" data-aos-delay="400">
+    <h2 class="text-center mb-4">Proyectos</h2>
+    <div class="row g-4">
+      
+      <!-- Tarjeta: Página personal -->
+      <div class="col-md-6" data-aos="fade-down" data-aos-delay="500">
+        <div class="card shadow-sm h-100">
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">Página personal</h5>
+            <p class="card-text">Mi primera web creada con HTML y BootStrap CSS.</p>
+            <p class="text-muted mt-3 fw-semibold">Ya te encuentras aquí</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarjeta: Modal de proyectos -->
+      <div class="col-md-6" data-aos="fade-down" data-aos-delay="650">
+        <div class="card shadow-sm h-100">
+          <div class="card-body text-center">
+            <h5 class="card-title fw-bold">Proyectos que he realizado</h5>
+            <p class="card-text">Aquí podrás ver algunos de mis proyectos que he realizado.</p>
+            <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#proyectosModal">
+              Ver proyectos
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Sección Contacto combinada -->
+  <section class="container my-5" data-aos="fade-down" data-aos-duration="1000" data-aos-delay="400">
+    <h2 class="text-center mb-4">Contáctame</h2>
+
+    <!-- Botones de redes -->
+    <div class="d-flex justify-content-center gap-3 mb-4" data-aos="fade-down" data-aos-delay="500">
+      <a href="mailto:tucorreo@example.com" class="btn btn-outline-success"><i class="bi bi-envelope"></i> Email</a>
+      <a href="https://github.com/luisRodrizz" target="_blank" class="btn btn-outline-dark"></i> GitHub</a>
+      <a href="https://www.linkedin.com/" target="_blank" class="btn btn-outline-success"><i class="bi bi-linkedin"></i> LinkedIn</a>
+    </div>
+
+    <!-- Formulario -->
+    <div class="row justify-content-center" data-aos="fade-down" data-aos-delay="600">
+      <div class="col-md-8">
+        <form id="contactForm" action="https://formspree.io/f/xnngznyl" method="POST" class="p-4 border rounded shadow-sm">
+          <div class="mb-3">
+            <label for="nombre" class="form-label">Nombre</label>
+            <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Correo electrónico</label>
+            <input type="email" class="form-control" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="mensaje" class="form-label">Mensaje</label>
+            <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+          </div>
+          <div class="text-center">
+            <button type="submit" class="btn btn-success px-4">Enviar mensaje</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-center py-4">
+  <p>Hecho con 💚 por Luis Rodríguez - 2025</p>
+  <div class="d-flex justify-content-center gap-3">
+    <a href="https://github.com/luisRodrizz" target="_blank" class="text-success fs-4"><i class="bi bi-github"></i></a>
+    <a href="https://linkedin.com/in/tuusuario" target="_blank" class="text-success fs-4"><i class="bi bi-linkedin"></i></a>
+    <a href="mailto:tuemail@example.com" class="text-success fs-4"><i class="bi bi-envelope-fill"></i></a>
+  </div>
+</footer>
+
+  <!-- Modal de Proyectos -->
+  <div class="modal fade" id="proyectosModal" tabindex="-1" aria-labelledby="proyectosModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content bg-light">
+        <div class="modal-header bg-success text-white">
+          <h5 class="modal-title" id="proyectosModalLabel">Mis Proyectos</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-4" id="listaProyectos">
+            <!-- Aquí se insertarán dinámicamente los proyectos -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script para envío del formulario -->
+    <script>
+      const form = document.getElementById("contactForm");
+      const successMessage = document.createElement("div");
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const data = new FormData(form);
+        const response = await fetch(form.action, {
+          method: form.method,
+          body: data,
+          headers: { 'Accept': 'application/json' }
+        });
+        if (response.ok) {
+          form.reset();
+          successMessage.className = "alert alert-success mt-3 text-center";
+          successMessage.textContent = "¡Gracias! Tu mensaje ha sido enviado correctamente.";
+          form.parentNode.insertBefore(successMessage, form.nextSibling);
+        } else {
+          successMessage.className = "alert alert-danger mt-3 text-center";
+          successMessage.textContent = "Ups... Ocurrió un error. Inténtalo nuevamente.";
+          form.parentNode.insertBefore(successMessage, form.nextSibling);
+        }
+      });
+    </script>
+
+    <script>
+    const modoOscuroBtn = document.getElementById("modoOscuroBtn");
+    const body = document.body;
+    const icono = modoOscuroBtn.querySelector("i");
+
+    // Verifica si el modo oscuro estaba activado antes
+    if (localStorage.getItem("modoOscuro") === "true") {
+      body.classList.add("dark-mode");
+      icono.classList.replace("bi-moon", "bi-brightness-high");
+      modoOscuroBtn.classList.replace("btn-light", "btn-dark");
+    }
+
+    modoOscuroBtn.addEventListener("click", () => {
+      body.classList.toggle("dark-mode");
+
+      const activado = body.classList.contains("dark-mode");
+
+      // Cambia el icono y el color del botón
+      if (activado) {
+        icono.classList.replace("bi-moon", "bi-brightness-high");
+        modoOscuroBtn.classList.replace("btn-light", "btn-dark");
+      } else {
+        icono.classList.replace("bi-brightness-high", "bi-moon");
+        modoOscuroBtn.classList.replace("btn-dark", "btn-light");
+      }
+
+      // Guarda la preferencia
+      localStorage.setItem("modoOscuro", activado);
+    });
+  </script>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        once: true, // solo anima una vez
+        offset: 120 // distancia desde la parte inferior para activar
+      });
+    </script>
+
+    <script>
+      const proyectos = [
+        {
+          titulo: "Proyecto Reconocimiento de Señas",
+          descripcion: "Página que reconoce tus señas mediante la captura, entrenamiento y predicción.",
+          link: "https://tuusuario.github.io/reconocimiento-senas/"
+        },
+        {
+          titulo: "Proyecto Login Facial",
+          descripcion: "Sistema de inicio de sesión que autentica usuarios mediante reconocimiento facial en tiempo real.",
+          link: "https://tuusuario.github.io/login-facial/"
+        }
+      ];
+
+      const listaProyectos = document.getElementById("listaProyectos");
+
+      proyectos.forEach(proyecto => {
+        const div = document.createElement("div");
+        div.classList.add("col-md-6", "col-12"); // 2 columnas en escritorio, 1 en móviles
+        div.innerHTML = `
+          <div class="card h-100 shadow-sm">
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">${proyecto.titulo}</h5>
+              <p class="card-text">${proyecto.descripcion}</p>
+              <a href="${proyecto.link}" class="btn btn-success px-4" target="_blank">Ver proyecto</a>
+            </div>
+          </div>
+        `;
+        listaProyectos.appendChild(div);
+      });
+    </script>
+  </body>
+</html>
